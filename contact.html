@@ -7,25 +7,29 @@
 <meta name="description" content="Terry Hsu Piano Academy: classical piano education for serious students, conservatory applicants and dedicated musicians of all ages.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
 <header><div class="wrap">
 <a class="brand" href="index.html">Terry Hsu Piano Academy</a>
-<nav aria-label="Main">
+<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+<nav id="primary-nav" aria-label="Main">
 <a href="index.html">Home</a><a href="programs.html">Programs</a><a href="results.html">Results</a><a href="about.html">About</a><a href="resources.html">Resources</a><a href="events.html">Events</a>
 <a class="btn" href="contact.html">Book a consultation</a>
 </nav></div></header>
 <main class=""><div class="phead"><div class="wrap"><h1>Start your piano journey</h1><p>Every student has different goals. Let’s determine the right path for you.</p></div></div>
 <section><div class="wrap" style="max-width:720px">
 <form id="f">
-<div class="row"><label>Student name<input type="text" required></label><label>Parent/guardian name<input type="text"></label></div>
+<div class="row"><label>Student name<input type="text" name="student_name" autocomplete="name" required></label><label>Parent/guardian name<input type="text" name="parent_name"></label></div>
+<label>Email address<input type="email" name="email" autocomplete="email" required></label>
 <div class="row"><label>Age<input type="number" min="3" max="99"></label><label>Current experience<input type="text"></label></div>
-<label>Current repertoire<textarea rows="2"></textarea></label>
+<label>Current repertoire<textarea rows="2" placeholder="List current pieces, if applicable"></textarea></label>
+<label>Anything else you would like us to know?<textarea rows="3"></textarea></label>
 <fieldset><legend>Goals</legend><div class="checks"><label><input type="checkbox">Recreational</label><label><input type="checkbox">Performance</label><label><input type="checkbox">Competition</label><label><input type="checkbox">Conservatory</label><label><input type="checkbox">College preparation</label><label><input type="checkbox">Other</label></div></fieldset>
 <fieldset><legend>Preferred lesson format</legend><div class="checks"><label><input type="radio" name="fmt">In person</label><label><input type="radio" name="fmt">Online</label></div></fieldset>
 <label>Schedule<input type="text" placeholder="Weekday afternoons, weekends…"></label>
 <button class="btn" type="submit">Request a Consultation</button>
+<p id="form-note" role="status" hidden></p>
 </form>
 <div id="thanks" role="status"><h3>Request received</h3><p>Thank you. We’ll follow up to find the right program for you.</p></div>
 </div></section>
@@ -35,6 +39,6 @@
 <p>Classical piano education for the next generation of pianists.</p>
 <a href="group-programs.html">Group Programs</a><a href="online-academy.html">Online Academy</a><a href="steinway.html">Steinway Partnership</a><a href="contact.html">Contact</a>
 </div></footer>
-<script src="js/main.js"></script>
+<script src="assets/main.js"></script>
 </body>
 </html>
