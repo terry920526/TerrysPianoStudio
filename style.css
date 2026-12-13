@@ -8,3 +8,56 @@ header{position:sticky;top:0;z-index:50;background:rgba(23,27,34,.97);color:var(
 @media(max-width:1000px){header .wrap{flex-wrap:wrap;padding-top:14px;padding-bottom:14px}.menu-toggle{display:block;margin-left:auto}nav{display:none;width:100%;flex-direction:column;align-items:stretch;gap:0;padding:8px 0 4px}nav.open{display:flex}nav a{padding:10px 2px;border-top:1px solid rgba(255,255,255,.1)}nav .btn{margin-top:10px}.split{gap:30px}}
 @media(max-width:700px){.wrap{padding:0 20px}section{padding:66px 0}.hero{padding-top:78px}.stage{min-height:190px;margin-top:42px}.row{grid-template-columns:1fr}.split{grid-template-columns:1fr}.portrait{max-width:340px}.card{padding:24px}.phead{padding:60px 0 48px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+
+/* TERRY HSU PIANO ACADEMY — refined black, ivory & champagne-gold identity */
+:root{
+ --bg:#fbf6ef;--surface:#fffdf9;--ink:#171716;--muted:#706b63;--line:#e8dfd2;
+ --accent:#a8864d;--accent-dark:#806337;--hero:#171716;--hero-ink:#fbf6ef;--gold:#b3945d;
+ --serif:'Bodoni Moda','Didot',Georgia,serif;
+ --sans:'Montserrat',Arial,sans-serif;
+ --display:'Cormorant Garamond',Georgia,serif;
+}
+body{background:var(--bg);color:var(--ink);font-size:15px;letter-spacing:.005em}
+h1,h2,h3{font-family:var(--display);font-weight:500;letter-spacing:-.015em}
+h1{font-family:var(--serif);font-weight:500;letter-spacing:-.035em;line-height:1.04}
+h2{font-family:var(--serif);font-weight:500;line-height:1.12}
+h3{font-size:1.7rem;font-weight:500}
+.wrap{max-width:1260px}
+header{background:rgba(251,246,239,.97);color:#171716;border-bottom:1px solid #e8dfd2;box-shadow:0 5px 24px rgba(40,30,15,.035)}
+header .wrap{min-height:94px;gap:28px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:#171716;white-space:nowrap}
+.brand-mark{width:62px;height:62px;object-fit:contain;mix-blend-mode:multiply}
+.brand-copy{display:flex;flex-direction:column;align-items:center;gap:3px}
+.brand-name{font-family:'Bodoni Moda',Georgia,serif;font-weight:600;font-size:1.45rem;line-height:1;letter-spacing:.045em}
+.brand-subtitle{font-family:'Montserrat',Arial,sans-serif;font-weight:300;font-size:.57rem;line-height:1.4;letter-spacing:.43em;padding-left:.43em}
+nav{font-family:var(--sans);font-size:.7rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase;gap:clamp(12px,1.5vw,22px)}
+nav a{color:#35312b;opacity:.9}nav a:hover,nav a[aria-current=page]{color:var(--accent-dark);opacity:1}
+header .btn{background:#171716;color:#fbf6ef;border-color:#171716;padding:13px 18px;font-size:.68rem;letter-spacing:.1em}
+header .btn:hover{background:var(--accent-dark);border-color:var(--accent-dark);color:white}
+.menu-toggle{color:#171716;border-color:#b9aa96;font-family:var(--sans);letter-spacing:.08em;text-transform:uppercase}
+.btn{background:#171716;border-color:#171716;color:#fbf6ef;border-radius:0;min-height:50px;padding:14px 25px;font-family:var(--sans);font-size:.72rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase}
+.btn:hover{background:var(--accent-dark);border-color:var(--accent-dark)}
+.btn.ghost{color:inherit;border-color:rgba(255,255,255,.65);background:transparent}
+.hero{background:#171716;color:var(--hero-ink);padding:clamp(82px,9vw,132px) 0 0}
+.hero:before{width:700px;height:700px;border-color:rgba(179,148,93,.22);right:-230px;top:-330px;box-shadow:0 0 0 70px rgba(179,148,93,.035),0 0 0 140px rgba(179,148,93,.025)}
+.hero h1{font-size:clamp(3rem,7vw,6.6rem);max-width:1000px}
+.hero h1 em{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:400;color:#c7aa76}
+.hero p{font-family:'Montserrat',Arial,sans-serif;font-size:.98rem;line-height:1.9;color:#d9d0c2;max-width:720px}
+.creds{font-family:'Montserrat',Arial,sans-serif;font-size:.67rem!important;letter-spacing:.22em;text-transform:uppercase;color:#c5a878!important}
+.accepted{border-left:1px solid var(--gold);font-size:.8rem!important;letter-spacing:.02em}
+.stage{min-height:330px;margin-top:65px;border:0;border-radius:0;background:#fbf6ef;position:relative;overflow:hidden}
+.stage:before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(251,246,239,.96),rgba(251,246,239,.62)),url('th-monogram.webp') center 46%/min(390px,45%) auto no-repeat;opacity:1}
+.stage>div{position:relative;z-index:1;max-width:650px;padding:35px}
+.stage strong{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:500;font-size:2.2rem;color:#25221d}
+.stage span{display:block;margin-top:12px;color:#766c5c;font-family:'Montserrat',Arial,sans-serif;font-size:.65rem;letter-spacing:.12em;text-transform:uppercase}
+.keys{height:36px;opacity:.25;background:repeating-linear-gradient(90deg,#fbf6ef 0 54px,#171716 54px 56px)}
+.phead{background:#171716;color:#fbf6ef}.phead:after{background:var(--gold);width:86px;height:1px}.phead p{color:#d9d0c2}.phead h1{font-size:clamp(3rem,6vw,5rem)}
+.band{background:#f3ece2;border-color:#e7ddcf}.card{background:#fffdf9;border:1px solid #e7ddcf;border-radius:0;box-shadow:0 12px 36px rgba(40,30,15,.045);padding:32px}.card h3,.feature h3{font-family:'Cormorant Garamond',Georgia,serif}.for,.tag{color:#8a6b3c}.premium{border:1px solid #b3945d}.feature{background:rgba(255,253,249,.7);border-left:1px solid #b3945d}.result{border-top:1px solid #a8864d;background:#fffdf9}.quote{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.65rem}.more{color:#806337;font-family:'Montserrat',Arial,sans-serif;font-size:.76rem;letter-spacing:.04em}
+.cta{background:#eae0d2}.cta h2{font-size:clamp(2.5rem,5vw,4.3rem)}
+input[type=text],input[type=email],input[type=number],textarea,select{border-radius:0;background:#fffdf9;border-color:#d9cebd;font-family:'Montserrat',Arial,sans-serif;font-size:.9rem}
+form{border-radius:0;background:#fffdf9;border-color:#e7ddcf}
+footer{background:#171716;color:#fbf6ef;padding:65px 0 48px}footer strong{font-family:'Bodoni Moda',Georgia,serif!important;letter-spacing:.08em;font-weight:500}footer p{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:1.25rem;color:#c9bda9}footer a{font-family:'Montserrat',Arial,sans-serif;font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:#c5a878}
+@media(max-width:1000px){header .wrap{min-height:82px}.brand-mark{width:54px;height:54px}nav{font-size:.72rem}nav a{color:#29251f;border-top:1px solid #e9dfd2}nav .btn{color:#fbf6ef;margin-top:10px}}
+@media(max-width:700px){.brand-mark{width:48px;height:48px}.brand-name{font-size:1.2rem}.brand-subtitle{font-size:.49rem;letter-spacing:.35em}.hero{padding-top:70px}.stage{min-height:230px;margin-top:42px}.stage:before{background:linear-gradient(90deg,rgba(251,246,239,.94),rgba(251,246,239,.72)),url('th-monogram.webp') center/250px auto no-repeat}.stage strong{font-size:1.8rem}.btn{width:auto;max-width:100%}}
+.brand-tagline{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:400;font-size:.77rem;line-height:1.05;letter-spacing:.025em;color:#92764b;margin-top:1px}
+@media(max-width:700px){.brand-tagline{font-size:.67rem}}
