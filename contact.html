@@ -1,45 +1,25 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Book a Consultation | Terry Hsu Piano Academy</title>
-<meta name="description" content="Terry Hsu Piano Academy: classical piano education for serious students, conservatory applicants and dedicated musicians of all ages.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Consultation | Terry Hsu Piano Academy</title><meta name="description" content="Request a piano consultation with Terry Hsu Piano Academy.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
-<link rel="icon" type="image/webp" href="assets/th-monogram-circle.webp">
-<link rel="stylesheet" href="assets/style.css">
-</head>
-<body>
-<header><div class="wrap">
-<a class="brand" href="index.html" aria-label="Terry Hsu Piano Academy home"><img src="assets/th-monogram.webp" alt="TH monogram" class="brand-mark"><span class="brand-copy"><span class="brand-name">TERRY HSU</span><span class="brand-subtitle">PIANO ACADEMY</span><span class="brand-tagline">Excellence in Every Note</span></span></a>
-<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
-<nav id="primary-nav" aria-label="Main">
-<a href="index.html">Home</a><a href="programs.html">Programs</a><a href="results.html">Results</a><a href="about.html">About</a><a href="resources.html">Resources</a><a href="events.html">Events</a>
-<a class="btn" href="contact.html">Book a consultation</a>
-</nav></div></header>
-<main class=""><div class="phead"><div class="wrap"><h1>Start your piano journey</h1><p>Every student has different goals. Let’s determine the right path for you.</p></div></div>
-<section><div class="wrap" style="max-width:720px">
-<form id="f">
-<div class="row"><label>Student name<input type="text" name="student_name" autocomplete="name" required></label><label>Parent/guardian name<input type="text" name="parent_name"></label></div>
-<label>Email address<input type="email" name="email" autocomplete="email" required></label>
-<div class="row"><label>Age<input type="number" min="3" max="99"></label><label>Current experience<input type="text"></label></div>
-<label>Current repertoire<textarea rows="2" placeholder="List current pieces, if applicable"></textarea></label>
-<label>Anything else you would like us to know?<textarea rows="3"></textarea></label>
-<fieldset><legend>Goals</legend><div class="checks"><label><input type="checkbox">Recreational</label><label><input type="checkbox">Performance</label><label><input type="checkbox">Competition</label><label><input type="checkbox">Conservatory</label><label><input type="checkbox">College preparation</label><label><input type="checkbox">Other</label></div></fieldset>
-<fieldset><legend>Preferred lesson format</legend><div class="checks"><label><input type="radio" name="fmt">In person</label><label><input type="radio" name="fmt">Online</label></div></fieldset>
-<label>Schedule<input type="text" placeholder="Weekday afternoons, weekends…"></label>
-<button class="btn" type="submit">Request a Consultation</button>
-<p id="form-note" role="status" hidden></p>
-</form>
-<div id="thanks" role="status"><h3>Request received</h3><p>Thank you. We’ll follow up to find the right program for you.</p></div>
-</div></section>
+<link rel="icon" type="image/webp" href="assets/th-monogram-circle.webp"><link rel="stylesheet" href="assets/style.css"></head><body>
+<header><div class="wrap header-inner"><a class="brand" href="index.html" aria-label="Terry Hsu Piano Academy home"><img class="brand-mark" src="assets/th-monogram.webp" alt="TH monogram"><span class="brand-copy"><span class="brand-name">TERRY HSU</span><span class="brand-subtitle">PIANO ACADEMY</span><span class="brand-tagline">Excellence in Every Note</span></span></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="primary-nav">Menu</button><nav id="primary-nav" aria-label="Main navigation"><a href="index.html" >Home</a><a href="programs.html" >Programs</a><a href="results.html" >Results</a><a href="about.html" >About</a><a href="resources.html" >Resources</a><a href="events.html" >Events</a><a class="btn" href="contact.html">Book a consultation</a></nav></div></header>
+<main>
+<section class="page-hero"><div class="wrap"><p class="eyebrow">Contact / Consultation</p><h1>Start Your Piano Journey</h1><p class="lede">Every student has different goals. Let's determine the right path for you.</p></div></section>
+<section><div class="wrap"><div class="form-shell"><div class="section-head"><h2>Request a Consultation</h2><p>Share a little about the student and their musical goals. We will follow up to discuss the next steps.</p></div>
+<form id="consultation-form" data-email="YOUR_EMAIL_ADDRESS">
+<label>Student name<input name="Student name" required></label><label>Parent / guardian name<input name="Parent or guardian name"></label>
+<label>Age<input name="Age" type="number" min="3" max="99"></label><label>Current experience<select name="Current experience"><option value="">Select experience</option><option>Beginner</option><option>Early intermediate</option><option>Intermediate</option><option>Advanced</option><option>Pre-college / collegiate level</option></select></label>
+<label class="full">Current repertoire<textarea name="Current repertoire" placeholder="List current pieces, if applicable."></textarea></label>
+<div class="full"><label>Goals</label><div class="checks"><label><input type="checkbox" name="Goals" value="Recreational">Recreational</label><label><input type="checkbox" name="Goals" value="Performance">Performance</label><label><input type="checkbox" name="Goals" value="Competition">Competition</label><label><input type="checkbox" name="Goals" value="Conservatory">Conservatory</label><label><input type="checkbox" name="Goals" value="College preparation">College preparation</label><label><input type="checkbox" name="Goals" value="Other">Other</label></div></div>
+<div class="full"><label>Preferred lesson format</label><div class="checks"><label><input type="checkbox" name="Preferred format" value="In-person">In-person</label><label><input type="checkbox" name="Preferred format" value="Online">Online</label></div></div>
+<label class="full">Schedule / availability<textarea name="Schedule" placeholder="Share preferred days and times."></textarea></label>
+<label class="full">Email address<input name="Email address" type="email" required></label><label class="full">Anything else we should know?<textarea name="Additional information"></textarea></label>
+<div class="full"><button class="btn" type="submit">Request a Consultation</button></div></form>
+<p style="font-size:11px;color:#81796c;margin-top:20px">Note: Before publishing, replace YOUR_EMAIL_ADDRESS in this page's form data-email attribute with the studio's preferred email address. The form then opens the visitor's email application with the consultation details prepared.</p>
+</div></div></section>
 </main>
-<footer><div class="wrap">
-<strong style="font-family:var(--serif);font-size:1.3rem">TERRY HSU PIANO ACADEMY</strong>
-<p>Classical piano education for the next generation of pianists.</p>
-<a href="group-programs.html">Group Programs</a><a href="online-academy.html">Online Academy</a><a href="steinway.html">Steinway Partnership</a><a href="contact.html">Contact</a>
-</div></footer>
-<script src="assets/main.js"></script>
-</body>
-</html>
+<footer><div class="wrap"><div class="footer-grid"><div><a class="brand" href="index.html"><img class="brand-mark" src="assets/th-monogram.webp" alt=""><span class="brand-copy"><span class="brand-name">TERRY HSU</span><span class="brand-subtitle">PIANO ACADEMY</span><span class="brand-tagline">Excellence in Every Note</span></span></a><p>Classical piano education for the next generation of pianists.</p></div><div><h3>Explore</h3><p><a href="programs.html">Programs</a><br><a href="group-programs.html">Group Programs</a><br><a href="online-academy.html">Online Academy</a><br><a href="steinway.html">Steinway Partnership</a></p></div><div><h3>Connect</h3><p><a href="contact.html">Request a consultation</a><br><a href="events.html">Upcoming events</a></p></div></div><div class="copyright">© <span id="year">2026</span> Terry Hsu Piano Academy. All rights reserved.</div></div></footer>
+<script src="assets/main.js"></script></body></html>
