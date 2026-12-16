@@ -122,3 +122,29 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
 });
+
+/* =================================
+   HERO IMAGE CAROUSEL
+================================= */
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const images = document.querySelectorAll(
+        ".hero-carousel .carousel-image"
+    );
+
+    if (images.length < 2) return;
+
+    let currentIndex = 0;
+
+    setInterval(function () {
+
+        images[currentIndex].classList.remove("active");
+
+        currentIndex = (currentIndex + 1) % images.length;
+
+        images[currentIndex].classList.add("active");
+
+    }, 4000);
+
+});
