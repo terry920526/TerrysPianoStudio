@@ -145,6 +145,6 @@ document.addEventListener("DOMContentLoaded", function () {
 
         images[currentIndex].classList.add("active");
 
-    }, 4000);
+    }, 3500);
 
 });
