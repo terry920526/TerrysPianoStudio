@@ -17,7 +17,6 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-
   // ==========================================
   // CONSULTATION FORM — SUPABASE
   // ==========================================
@@ -59,6 +58,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const parentName = data.get("Parent or guardian name")?.trim();
     const ageValue = data.get("Age");
     const email = data.get("Email address")?.trim();
+    const phoneNumber = data.get("Phone number")?.trim();
     const experience = data.get("Current experience");
     const repertoire = data.get("Current repertoire")?.trim();
     const schedule = data.get("Schedule")?.trim();
@@ -74,6 +74,7 @@ document.addEventListener("DOMContentLoaded", () => {
       parent_name: parentName || null,
       age: ageValue ? Number(ageValue) : null,
       email: email,
+      phone_number: phoneNumber || null,
       experience: experience || null,
       repertoire: repertoire || null,
       goals: goals.length ? goals.join(", ") : null,
